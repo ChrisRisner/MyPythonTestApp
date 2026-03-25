@@ -15,7 +15,7 @@ implementation, and validation phases.
 
 ## Prerequisites
 
-* Python 3.13 or later
+* Python 3.11 or later
 * [uv](https://docs.astral.sh/uv/) package manager
 
 ## Quick Start

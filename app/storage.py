@@ -29,10 +29,10 @@ def get_user(data_file, user_id):
 
 def add_user(data_file, user_data):
     users = _read_data(data_file)
-    user_data["id"] = str(uuid.uuid4())
-    users.append(user_data)
+    new_user = {**user_data, "id": str(uuid.uuid4())}
+    users.append(new_user)
     _write_data(data_file, users)
-    return user_data
+    return new_user
 
 
 def update_user(data_file, user_id, user_data):
